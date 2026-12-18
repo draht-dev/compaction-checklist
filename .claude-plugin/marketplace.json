@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "compaction-checklist",
+  "description": "A PreCompact checklist that keeps the why through repeated compactions.",
+  "owner": { "name": "Oskar Freye", "url": "https://freye.tech" },
+  "plugins": [
+    {
+      "name": "compaction-checklist",
+      "source": "./",
+      "description": "Every compaction keeps decisions with their reasons, rejected options, the agent's own follow-ups and the next step word for word.",
+      "category": "productivity",
+      "homepage": "https://github.com/draht-dev/compaction-checklist"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "compaction-checklist",
+  "version": "1.0.0",
+  "description": "Every compaction keeps decisions with their reasons, rejected options, the agent's own follow-ups and the next step word for word. A Claude Code plugin and a draht package.",
+  "license": "MIT",
+  "type": "module",
+  "author": "Oskar Freye (https://freye.tech)",
+  "repository": { "type": "git", "url": "git+https://github.com/draht-dev/compaction-checklist.git" },
+  "homepage": "https://github.com/draht-dev/compaction-checklist",
+  "keywords": ["draht-package", "claude-code-plugin", "compaction"],
+  "draht": {
+    "extensions": ["./extensions/compaction-checklist.ts"]
+  },
+  "peerDependencies": {
+    "@draht/coding-agent": "*"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "description": "Prints the compaction checklist before every compaction. Claude Code passes a PreCompact hook's output to the summarizer as instructions.",
+  "hooks": {
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cat > /dev/null; cat \"${CLAUDE_PLUGIN_ROOT}/checklist.md\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "compaction-checklist",
+  "version": "1.0.0",
+  "description": "Every compaction keeps decisions with their reasons, rejected options, the agent's own follow-ups and the next step word for word.",
+  "author": { "name": "Oskar Freye", "url": "https://freye.tech" },
+  "homepage": "https://github.com/draht-dev/compaction-checklist",
+  "repository": "https://github.com/draht-dev/compaction-checklist",
+  "license": "MIT",
+  "keywords": ["compaction", "compact", "precompact", "context", "summary"]
+}
