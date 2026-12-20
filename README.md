@@ -21,7 +21,7 @@ The plugin registers a `PreCompact` hook that prints the checklist. Claude Code 
 draht install git:github.com/draht-dev/compaction-checklist
 ```
 
-The extension adds the checklist to draht's own summary prompt and keeps the text you type after `/compact`. It needs draht's `customInstructions` result for `session_before_compact`. On a draht version without it, the extension loads and does nothing.
+The extension adds the checklist to draht's own summary prompt and keeps the text you type after `/compact`. It needs draht 2026.12.19 or later, which lets `session_before_compact` return `customInstructions`. On older versions the extension loads and does nothing.
 
 ## Does it help?
 
